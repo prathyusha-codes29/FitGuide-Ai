@@ -1,0 +1,9 @@
+FITGUIDE AI - DATASET CLEANING REPORT
+============================================================
+
+Total files checked    : 16767
+Valid images           : 16767
+Invalid images         : 0
+Unsupported files      : 0
+Empty classes          : 0
+
